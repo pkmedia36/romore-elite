@@ -1,0 +1,340 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Book Appointment | ROMORE ELITE AUTO CARE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800;900&amp;family=Hanken+Grotesk:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        body {
+            background-color: #0A0A0A;
+            color: #e5e2e1;
+            overflow-x: hidden;
+        }
+
+        .neon-border-focus:focus-within {
+            border-color: #00dbe7;
+            box-shadow: 0 0 15px rgba(0, 242, 255, 0.2);
+        }
+
+        .glass-panel {
+            background: rgba(26, 26, 26, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(68, 71, 72, 0.3);
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #141313;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #242424;
+            border-radius: 10px;
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(0, 242, 255, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(0, 242, 255, 0.5); }
+        }
+
+        .cta-glow:hover {
+            animation: pulse-glow 2s infinite;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#000c0d",
+                    "secondary-container": "#474746",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "surface-container-low": "#1c1b1b",
+                    "neon-glow": "rgba(0, 242, 255, 0.4)",
+                    "surface-charcoal": "#242424",
+                    "tertiary-fixed-dim": "#00dbe7",
+                    "error-container": "#93000a",
+                    "inverse-on-surface": "#313030",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "on-surface": "#e5e2e1",
+                    "outline-variant": "#444748",
+                    "on-tertiary-fixed-variant": "#004f54",
+                    "primary-container": "#0a0a0a",
+                    "on-tertiary": "#00363a",
+                    "primary": "#c9c6c5",
+                    "tertiary": "#00dbe7",
+                    "inverse-surface": "#e5e2e1",
+                    "surface-bright": "#3a3939",
+                    "on-error": "#690005",
+                    "surface": "#141313",
+                    "outline": "#8e9192",
+                    "surface-variant": "#353434",
+                    "background": "#141313",
+                    "surface-container-high": "#2b2a2a",
+                    "on-primary": "#313030",
+                    "inverse-primary": "#5f5e5e",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-primary-fixed": "#1c1b1b",
+                    "surface-container-lowest": "#0e0e0e",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-dim": "#141313",
+                    "on-primary-container": "#7b7979",
+                    "on-tertiary-container": "#00878e",
+                    "on-secondary-container": "#b7b5b4",
+                    "on-secondary": "#313030",
+                    "primary-fixed": "#e5e2e1",
+                    "error": "#ffb4ab",
+                    "on-surface-variant": "#c4c7c7",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-fixed": "#74f5ff",
+                    "secondary-fixed": "#e5e2e1",
+                    "surface-container-highest": "#353434",
+                    "surface-tint": "#c9c6c5",
+                    "metallic-silver": "#C0C0C0",
+                    "secondary": "#c8c6c5",
+                    "on-tertiary-fixed": "#002022",
+                    "on-secondary-fixed-variant": "#474746",
+                    "on-background": "#e5e2e1",
+                    "surface-container": "#201f1f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "section-padding-mobile": "64px",
+                    "gutter": "24px",
+                    "section-padding-desktop": "120px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "display-hero": ["Montserrat"],
+                    "stat-value": ["Montserrat"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "label-caps": ["JetBrains Mono"],
+                    "headline-lg": ["Montserrat"],
+                    "body-md": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "display-hero": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "900"}],
+                    "stat-value": ["40px", {"lineHeight": "1.0", "fontWeight": "800"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="antialiased custom-scrollbar" style="scroll-behavior: smooth;">
+<!-- Top Navigation -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-md border-b border-outline-variant/20 shadow-[0_0_20px_rgba(0,242,255,0.1)]">
+<div class="flex justify-between items-center px-gutter py-4 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-tertiary">menu</span>
+<a href="services.html" class="block"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWaYnJtM8pfz9GdiAwOVyNlMEDjRUwLLsY4X7USnR0v1aCabeic6EQNwl0L5BC61fOWObKMKHeKHZepkuEmoQKeOIfWXOIMj1iaiPEx77jOOMEXdqfhmqBOJeLQtsfAReiemXa9QwQgcIQHKiSzdtjSsLBmDMlRcHC_T4Jxru3tW-xMCWFcssZ_L5P1AdxyRqpSV4RH_D43c3QL1co2QjZ8OiWBKxRSuTmSI64g4XkT3uZ4tunvYv61F8oxH_LHVnyKA" alt="RoMore Elite Logo" class="h-10 w-auto object-contain"></a>
+</div>
+<nav class="hidden md:flex gap-8 items-center"><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="showroom.html">Showroom</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="services.html">Services</a><a class="font-label-caps text-label-caps text-tertiary font-bold transition-colors duration-300" href="book.html">Book</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="profile.html">Profile</a></nav>
+<span class="material-symbols-outlined text-tertiary cursor-pointer active:scale-95 transition-transform">account_circle</span>
+</div>
+</header>
+<main class="pt-32 pb-40 px-gutter min-h-screen relative overflow-hidden">
+<!-- Background Animation -->
+
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 relative z-10">
+<!-- Left Side: Header & Intro -->
+<div class="lg:col-span-5 flex flex-col justify-center">
+<div class="inline-block px-4 py-1 rounded-full bg-tertiary-container/30 border border-tertiary/20 mb-6 w-fit">
+<span class="font-label-caps text-label-caps text-tertiary">RESERVE EXCELLENCE</span>
+</div>
+<h2 class="font-display-hero text-headline-lg md:text-display-hero mb-8 leading-none">PRECISION <br><span class="text-tertiary">DEFINED.</span></h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mb-12">
+                    Schedule your private consultation and treatment. Our specialists ensure every square inch of your vehicle reaches a mirror-finish standard that exceeds factory expectations.
+                </p>
+<div class="hidden lg:block space-y-6 border-l-2 border-outline-variant/30 pl-8">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-caps text-label-caps">CERTIFIED CERAMIC PRO INSTALLERS</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">timer</span>
+<span class="font-label-caps text-label-caps">SAME-DAY STAGE 1 QUOTES</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">shield_with_heart</span>
+<span class="font-label-caps text-label-caps">CLIMATE CONTROLLED GALLERY</span>
+</div>
+</div>
+</div>
+<!-- Right Side: Booking Form -->
+<div class="lg:col-span-7">
+<form class="glass-panel p-8 md:p-12 rounded-xl space-y-8" id="bookingForm">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Car Details -->
+<div class="space-y-2 group">
+<label class="font-label-caps text-label-caps text-outline block ml-1">CAR MAKE &amp; MODEL</label>
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 neon-border-focus transition-all duration-300">
+<span class="material-symbols-outlined text-outline mr-3">directions_car</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface placeholder:text-outline/40 font-body-md" placeholder="e.g. Porsche 911 GT3" type="text">
+</div>
+</div>
+<!-- Service Selection -->
+<div class="space-y-2 group">
+<label class="font-label-caps text-label-caps text-outline block ml-1">SERVICE SELECTION</label>
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 neon-border-focus transition-all duration-300">
+<span class="material-symbols-outlined text-outline mr-3">auto_fix_high</span>
+<select class="bg-transparent border-none focus:ring-0 w-full text-on-surface font-body-md appearance-none">
+<option class="bg-surface">Ceramic Coating Pro</option>
+<option class="bg-surface">Paint Correction Stage 2</option>
+<option class="bg-surface">Elite Interior Restoration</option>
+<option class="bg-surface">Full Track-Prep Detail</option>
+</select>
+</div>
+</div>
+<!-- Date -->
+<div class="space-y-2 group">
+<label class="font-label-caps text-label-caps text-outline block ml-1">PREFERRED DATE</label>
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 neon-border-focus transition-all duration-300">
+<span class="material-symbols-outlined text-outline mr-3">calendar_today</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface font-body-md [color-scheme:dark]" type="date">
+</div>
+</div>
+<!-- Time -->
+<div class="space-y-2 group">
+<label class="font-label-caps text-label-caps text-outline block ml-1">TIME SLOT</label>
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 neon-border-focus transition-all duration-300">
+<span class="material-symbols-outlined text-outline mr-3">schedule</span>
+<select class="bg-transparent border-none focus:ring-0 w-full text-on-surface font-body-md appearance-none">
+<option class="bg-surface">09:00 AM</option>
+<option class="bg-surface">11:30 AM</option>
+<option class="bg-surface">02:00 PM</option>
+<option class="bg-surface">04:30 PM</option>
+</select>
+</div>
+</div>
+</div>
+<hr class="border-outline-variant/20">
+<!-- Contact Details -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2 group">
+<label class="font-label-caps text-label-caps text-outline block ml-1">FULL NAME</label>
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 neon-border-focus transition-all duration-300">
+<span class="material-symbols-outlined text-outline mr-3">person</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface placeholder:text-outline/40 font-body-md" placeholder="John Doe" type="text">
+</div>
+</div>
+<div class="space-y-2 group">
+<label class="font-label-caps text-label-caps text-outline block ml-1">PHONE NUMBER</label>
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 neon-border-focus transition-all duration-300">
+<span class="material-symbols-outlined text-outline mr-3">call</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface placeholder:text-outline/40 font-body-md" placeholder="+971 55 915 1072" type="tel">
+</div>
+</div>
+</div>
+<!-- Summary Card -->
+<div class="bg-tertiary-container/40 p-6 rounded-lg border border-tertiary/10">
+<div class="flex justify-between items-center mb-4">
+<h4 class="font-label-caps text-label-caps text-on-tertiary-container">BOOKING SUMMARY</h4>
+<span class="px-2 py-1 bg-tertiary text-on-tertiary text-[10px] font-bold rounded">PENDING APPROVAL</span>
+</div>
+<div class="flex flex-col gap-2 text-on-surface-variant font-body-md">
+<div class="flex justify-between">
+<span class="">Estimated Duration:</span>
+<span class="text-on-surface font-semibold">6-8 Hours</span>
+</div>
+<div class="flex justify-between">
+<span class="">Service Level:</span>
+<span class="text-on-surface font-semibold">Elite Signature</span>
+</div>
+</div>
+</div>
+<!-- Confirm Button -->
+<button class="cta-glow w-full bg-tertiary text-on-tertiary-fixed font-display-hero text-headline-md py-6 rounded-xl hover:bg-tertiary/90 transition-all duration-300 active:scale-95 flex items-center justify-center gap-4" type="submit">
+                        CONFIRM BOOKING
+                        <span class="material-symbols-outlined">arrow_forward_ios</span>
+</button>
+<p class="text-center font-label-caps text-[12px] text-outline">
+                        BY CONFIRMING, YOU AGREE TO OUR SERVICE TERMS AND PRIVACY POLICY.
+                    </p>
+</form>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-padding-mobile md:py-section-padding-desktop bg-surface-dim dark:bg-surface-dim border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-center gap-base px-gutter max-w-container-max mx-auto">
+<a href="book.html" class="block mb-4"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdazg-iKkviDcifakfw44xdTnlGfhbc6WghT8VJ_CGiDvzvky4uLUgTfLQwmF3Pz3ho5lIISeFtAohpH2sYj6XxWoU4VBIBuRNaNYGcfQqVBS0t5lC_iszIXAHKAbZTYWCwtGFAkEL00nukp6qXSQjZKsv-5zr2zkfkHedh72DGieVq5InyYIr9efduivrN3p05T5VfI5cKPhAuY9UE9laQJXh6dv9hP1ROpLWuCk5EJUkZgWhrjzRv5f5At-AiauEsw" alt="RoMore Elite Logo" class="h-12 w-auto object-contain"></a>
+<div class="flex gap-8"><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="#">Privacy Policy</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="#">Terms of Service</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="https://wa.me/971559151072" style="opacity: 0;">Contact</a></div>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-80">© 2024 ROMORE ELITE AUTO CARE. PRECISION DEFINED.</p>
+</div>
+</footer>
+<!-- WhatsApp Floating Action Button -->
+<a class="fixed bottom-24 right-8 z-[60] w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(37,211,102,0.4)] hover:scale-110 active:scale-90 transition-all duration-300 group" href="https://wa.me/971559151072" target="_blank">
+<svg fill="white" height="32" viewBox="0 0 256 256" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M187.58,144.84l-32-16a8,8,0,0,0-8,1l-14.3,10.73a74.48,74.48,0,0,1-26.26-26.26L117.75,100a8,8,0,0,0,1-8l-16-32a8,8,0,0,0-10.4-3.72l-32,16a8,8,0,0,0-4.35,7.12C56,86.84,59.3,121.25,85.2,147.15c25.9,25.9,60.31,29.21,73.76,29.21a8,8,0,0,0,7.12-4.35l16-32A8,8,0,0,0,187.58,144.84Z"></path>
+</svg>
+<div class="absolute right-16 bg-surface-charcoal border border-outline-variant text-on-surface px-3 py-1 rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none font-label-caps text-[10px]">
+            CHAT WITH A SPECIALIST
+        </div>
+</a>
+<!-- Bottom Navigation (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-surface-container-lowest/95 dark:bg-surface-container-lowest/95 backdrop-blur-xl border-t border-outline-variant/30 shadow-[0_-4px_24px_rgba(0,0,0,0.8)] z-50 rounded-t-xl"><a class="flex flex-col items-center justify-center text-outline hover:text-tertiary transition-all active:scale-90" href="{{DATA:SCREEN:SCREEN_5}}"><span class="material-symbols-outlined">directions_car</span><span class="font-label-caps text-label-caps text-[10px] mt-1">Showroom</span></a><a class="flex flex-col items-center justify-center text-outline hover:text-tertiary transition-all active:scale-90" href="{{DATA:SCREEN:SCREEN_6}}"><span class="material-symbols-outlined">auto_fix_high</span><span class="font-label-caps text-label-caps text-[10px] mt-1">Services</span></a><a class="flex flex-col items-center justify-center text-tertiary dark:text-tertiary shadow-[0_0_15px_rgba(0,242,255,0.3)] bg-tertiary-container/20 rounded-xl px-4 py-1 transition-all active:scale-90" href="{{DATA:SCREEN:SCREEN_3}}"><span class="material-symbols-outlined">calendar_today</span><span class="font-label-caps text-label-caps text-[10px] mt-1">Book</span></a><a class="flex flex-col items-center justify-center text-outline hover:text-tertiary transition-all active:scale-90" href="#"><span class="material-symbols-outlined">person</span><span class="font-label-caps text-label-caps text-[10px] mt-1">Profile</span></a></nav>
+<script>
+        // Form Submission Interactivity
+        document.getElementById('bookingForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerHTML;
+            
+            btn.innerHTML = `
+                <span class="material-symbols-outlined animate-spin">sync</span>
+                PROCESSING...
+            `;
+            btn.classList.add('opacity-80', 'cursor-not-allowed');
+
+            setTimeout(() => {
+                btn.innerHTML = `
+                    <span class="material-symbols-outlined">check_circle</span>
+                    REQUEST SENT
+                `;
+                btn.classList.remove('bg-tertiary');
+                btn.classList.add('bg-green-500', 'text-white');
+                
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                    btn.classList.remove('bg-green-500', 'text-white', 'opacity-80', 'cursor-not-allowed');
+                    btn.classList.add('bg-tertiary');
+                    e.target.reset();
+                }, 3000);
+            }, 2000);
+        });
+
+        // Hover effect for inputs to simulate technical "engagement"
+        const inputs = document.querySelectorAll('input, select');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.style.borderBottomColor = '#00dbe7';
+            });
+            input.addEventListener('blur', () => {
+                input.parentElement.style.borderBottomColor = '';
+            });
+        });
+    </script>
+
+
+
+
+</body></html>

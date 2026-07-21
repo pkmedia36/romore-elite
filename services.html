@@ -1,0 +1,293 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Services | ROMORE ELITE AUTO CARE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&amp;family=Hanken+Grotesk:wght@400;500&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .neon-border-glow:hover {
+            box-shadow: 0 0 15px rgba(0, 242, 255, 0.3);
+            border-color: #00dbe7;
+        }
+        .glass-panel {
+            background: rgba(26, 26, 26, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(0, 242, 255, 0.5);
+        }
+        body {
+            background-color: #0A0A0A;
+            color: #e5e2e1;
+            overflow-x: hidden;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#000c0d",
+                        "secondary-container": "#474746",
+                        "primary-fixed-dim": "#c9c6c5",
+                        "surface-container-low": "#1c1b1b",
+                        "neon-glow": "rgba(0, 242, 255, 0.4)",
+                        "surface-charcoal": "#242424",
+                        "tertiary-fixed-dim": "#00dbe7",
+                        "error-container": "#93000a",
+                        "inverse-on-surface": "#313030",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-surface": "#e5e2e1",
+                        "outline-variant": "#444748",
+                        "on-tertiary-fixed-variant": "#004f54",
+                        "primary-container": "#0a0a0a",
+                        "on-tertiary": "#00363a",
+                        "primary": "#c9c6c5",
+                        "tertiary": "#00dbe7",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-bright": "#3a3939",
+                        "on-error": "#690005",
+                        "surface": "#141313",
+                        "outline": "#8e9192",
+                        "surface-variant": "#353434",
+                        "background": "#141313",
+                        "surface-container-high": "#2b2a2a",
+                        "on-primary": "#313030",
+                        "inverse-primary": "#5f5e5e",
+                        "on-primary-fixed-variant": "#474646",
+                        "on-primary-fixed": "#1c1b1b",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "surface-dim": "#141313",
+                        "on-primary-container": "#7b7979",
+                        "on-tertiary-container": "#00878e",
+                        "on-secondary-container": "#b7b5b4",
+                        "on-secondary": "#313030",
+                        "primary-fixed": "#e5e2e1",
+                        "error": "#ffb4ab",
+                        "on-surface-variant": "#c4c7c7",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed": "#74f5ff",
+                        "secondary-fixed": "#e5e2e1",
+                        "surface-container-highest": "#353434",
+                        "surface-tint": "#c9c6c5",
+                        "metallic-silver": "#C0C0C0",
+                        "secondary": "#c8c6c5",
+                        "on-tertiary-fixed": "#002022",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-background": "#e5e2e1",
+                        "surface-container": "#201f1f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "section-padding-mobile": "64px",
+                        "gutter": "24px",
+                        "section-padding-desktop": "120px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "display-hero": ["Montserrat"],
+                        "stat-value": ["Montserrat"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-caps": ["JetBrains Mono"],
+                        "headline-lg": ["Montserrat"],
+                        "body-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "display-hero": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "900"}],
+                        "stat-value": ["40px", {"lineHeight": "1.0", "fontWeight": "800"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-caps": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background">
+<!-- TopAppBar -->
+<header class="bg-surface/80 dark:bg-surface/80 backdrop-blur-md text-tertiary dark:text-tertiary-fixed-dim fixed top-0 w-full z-50 border-b border-outline-variant/20 shadow-[0_0_20px_rgba(0,242,255,0.1)]">
+<div class="flex justify-between items-center px-gutter py-4 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-tertiary">menu</span>
+</button>
+<a href="home.html" class="block"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnTpnUejV9N6omyhvx0Lt409F8MdULx5wk5Nde6i3TGfZuNoOnO8BmBGMtZhsuLWT78PZcvCwkl1rLFlrzmhlesoRUJL8wKDxq5D9zfaP4_vg_0m8fMH9vpBW1VOnygsstpNZZvpmXLs1uESzrtemaBhc2Ac1FrfgLhQIKgJHHulCx2NHsgUiuGOUpaywtdQspCZgRTbMlhyNGtI6vve9WXY38Q0VrLwXL0YU-i8JeUn8h2FjCCPJxitz5Zc7hTnhXrg" alt="RoMore Elite Logo" class="h-12 w-auto object-contain"></a>
+</div>
+<nav class="hidden md:flex gap-8"><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="showroom.html">Showroom</a><a class="font-label-caps text-label-caps text-tertiary font-bold transition-colors duration-300" href="services.html">Services</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="book.html">Book</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="porfolio.html">Portfolio</a></nav>
+<div class="active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-tertiary text-headline-md">account_circle</span>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32">
+<!-- Hero Section -->
+<section class="relative h-[60vh] flex items-center justify-center overflow-hidden mb-section-padding-desktop">
+
+<div class="relative z-10 text-center px-gutter">
+<span class="font-label-caps text-label-caps text-tertiary tracking-[0.3em] mb-4 block">EXCELLENCE DEFINED</span>
+<h2 class="font-display-hero text-display-hero md:text-display-hero mb-6">ROMORE CATALOGUE</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Precision automotive care for the most discerning collectors. Every detail is a pursuit of perfection.
+                </p>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-background to-transparent"></div>
+</section>
+<!-- Services Grid -->
+<section class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-3 gap-base md:gap-gutter">
+<!-- Service 1: Ceramic Coating -->
+<div class="glass-panel rounded-xl overflow-hidden group border border-outline-variant/30 transition-all duration-500 hover:border-tertiary/50 hover:shadow-[0_0_30px_rgba(0,242,255,0.15)] flex flex-col">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A macro close-up of a high-end black supercar's hood showing a deep, mirror-like gloss after ceramic coating. Liquid-like reflections of cool cyan neon lights ripple across the perfectly smooth surface. The lighting is dramatic, accentuating the hydrophobic water beading effects. Cinematic quality, luxury automotive photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuscbsiL55oL-xWIqo5_w-1O2ame1l2fOHL6byJcXcMSWHGjeHyna4XuJ24RtbxOIq7AuGRz5ZBoxx-A5shh24ZSaNt4l0VZzwf3wZ6y5cHvLVUMfzI1Wc0IrDm67O3YB-gwJ_--6MMr082oBdA1h2a7_0SL1tbjGUx-RMe7A9SgsqwJ2bf_OhGV4LJpjn4EUo00uQosZ_y4l53aE8ZqAVULNKVzZKmAcXR7PHPPZfggbhg5XUnyrW" alt="">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest to-transparent"></div>
+<div class="absolute bottom-4 left-6">
+<span class="bg-tertiary/10 text-tertiary font-label-caps text-[10px] px-3 py-1 rounded-full border border-tertiary/30">9H PROTECTION</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-tertiary transition-colors">Ceramic Coating</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">
+                        Mirror gloss and 9H protection. Our nanotech coatings create a permanent chemical bond that shields your investment from environmental damage.
+                    </p>
+<div class="flex gap-4">
+<a href="book.html" class="flex-1 py-3 px-4 rounded-lg bg-tertiary text-on-tertiary font-label-caps text-label-caps hover:shadow-[0_0_20px_#00dbe7] active:scale-95 transition-all text-center flex items-center justify-center">BOOK</a>
+<button class="flex-1 py-3 px-4 rounded-lg border border-outline text-on-surface-variant font-label-caps text-label-caps hover:border-tertiary hover:text-tertiary transition-all">
+                            LEARN MORE
+                        </button>
+</div>
+</div>
+</div>
+<!-- Service 2: Paint Correction -->
+<div class="glass-panel rounded-xl overflow-hidden group border border-outline-variant/30 transition-all duration-500 hover:border-tertiary/50 hover:shadow-[0_0_30px_rgba(0,242,255,0.15)] flex flex-col">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A professional detailer using a high-end orbital polisher on a dark blue metallic car panel. The image shows a clear before-and-after split: one side is dull with visible swirl marks, while the other side is flawlessly corrected to a brilliant shine. Focused spot lighting highlights the technical precision of the process. Moody, high-contrast garage setting with glowing accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDX8pt0YDyw1kSLZFvGo8dd13A9ic7CNvitTFKMNyD6oHkoId3U5Gn8zjNXX6Ktsr-tH8zUNM4epPta01_B3WhDaly4amZy1a2srvsORswMtO7GJL0mhm9AIo3Aw6L4NAk4Y1yCWvg2CC-orbYNVjUY23D3LwYtyOhylQum1xVzaZoygkoZodhAL7C63lZE-wcbQLMvOC1CU3rv7CFSJX7_zbTUH6KSPh1qKHOnBq1o6SXbjhZsx6mj" alt>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest to-transparent"></div>
+<div class="absolute bottom-4 left-6">
+<span class="bg-tertiary/10 text-tertiary font-label-caps text-[10px] px-3 py-1 rounded-full border border-tertiary/30">LEVEL 3 CORRECTION</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-tertiary transition-colors">Paint Correction</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">
+                        Leveling clear coat and removing swirls. We utilize multi-stage machine polishing to restore depth and clarity to even the most neglected finishes.
+                    </p>
+<div class="flex gap-4">
+<a href="book.html" class="flex-1 py-3 px-4 rounded-lg bg-tertiary text-on-tertiary font-label-caps text-label-caps hover:shadow-[0_0_20px_#00dbe7] active:scale-95 transition-all text-center flex items-center justify-center">BOOK</a>
+<button class="flex-1 py-3 px-4 rounded-lg border border-outline text-on-surface-variant font-label-caps text-label-caps hover:border-tertiary hover:text-tertiary transition-all">
+                            LEARN MORE
+                        </button>
+</div>
+</div>
+</div>
+<!-- Service 3: Interior Detailing -->
+<div class="glass-panel rounded-xl overflow-hidden group border border-outline-variant/30 transition-all duration-500 hover:border-tertiary/50 hover:shadow-[0_0_30px_rgba(0,242,255,0.15)] flex flex-col">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="The pristine interior of a luxury vehicle featuring perforated cognac leather seats and carbon fiber trim. The surfaces are spotlessly clean, reflecting soft ambient cockpit lighting. The atmosphere is sterile and sophisticated, showcasing surgical-level attention to detail in every stitch and crevice. Dark charcoal shadows contrast with warm leather tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjglHByyL2tDfd9SrQ7vhpo2ZPsxkTEdTaqqe_8RCDtP9pSmz88etIFs_kkkWmKrZqM1hx7rH6-HGmKcFf-v1qXE3Od0KHTpwaI1NTGT6EQ2ngFHR59P-IuX8P_Rrla-g3H5b6jtkPkV3J_19gbgeHaZ4o1_fbFvUGVDz4ud2DspE3VTqQ5go2HVcfQ7KiwJLGlPC6vD4R7ZDh4Nq4M9sPWhndPYk4cGS-HFL6LPSyGYmvN3Kmstfj" alt="">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest to-transparent"></div>
+<div class="absolute bottom-4 left-6">
+<span class="bg-tertiary/10 text-tertiary font-label-caps text-[10px] px-3 py-1 rounded-full border border-tertiary/30">RESTORATION</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 group-hover:text-tertiary transition-colors">Interior Detailing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 flex-grow">
+                        Surgical cleaning and leather restoration. We rejuvenate every surface, from deep-steam extraction to pH-balanced conditioning for fine hides.
+                    </p>
+<div class="flex gap-4">
+<a href="book.html" class="flex-1 py-3 px-4 rounded-lg bg-tertiary text-on-tertiary font-label-caps text-label-caps hover:shadow-[0_0_20px_#00dbe7] active:scale-95 transition-all text-center flex items-center justify-center">BOOK</a>
+<button class="flex-1 py-3 px-4 rounded-lg border border-outline text-on-surface-variant font-label-caps text-label-caps hover:border-tertiary hover:text-tertiary transition-all">
+                            LEARN MORE
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="max-w-container-max mx-auto px-gutter mt-section-padding-desktop">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter border-y border-outline-variant/20 py-16">
+<div class="text-center">
+<div class="font-stat-value text-stat-value text-tertiary mb-2 animate-fadeIn">500+</div>
+<div class="font-label-caps text-[12px] text-outline uppercase tracking-widest">Coated Vehicles</div>
+</div>
+<div class="text-center">
+<div class="font-stat-value text-stat-value text-tertiary mb-2 animate-fadeIn">15k</div>
+<div class="font-label-caps text-[12px] text-outline uppercase tracking-widest">Hours Polished</div>
+</div>
+<div class="text-center">
+<div class="font-stat-value text-stat-value text-tertiary mb-2 animate-fadeIn">100%</div>
+<div class="font-label-caps text-[12px] text-outline uppercase tracking-widest">Satisfaction</div>
+</div>
+<div class="text-center">
+<div class="font-stat-value text-stat-value text-tertiary mb-2 animate-fadeIn">Lifetime</div>
+<div class="font-label-caps text-[12px] text-outline uppercase tracking-widest">Warranty Avail.</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-dim dark:bg-surface-dim w-full py-section-padding-mobile md:py-section-padding-desktop border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-center gap-base px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col items-center md:items-start">
+<a href="book.html" class="block mb-4"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOjp_-t0Ax8bER7dm5dXXEdeG9IpXWQzeDog5UD__PVdyvgEm6jY_hcPIKvGHpgcUHsbdETmIYJwSnb-j96RuEtftGQ4LUzg_WjZXmaJF2qUC0u1K-rv8wj5p2D1M9f4FbPEVyTzrGZIH6fxPW_PxjcJr6vI4ug_Lg-JHC2FThkWK9cE5GishbfZ4dfcwm9h0LSgn7TidTb6vZfA79c2RTV6wWp6W5Z4gHJ01-BSW3I9E8qxc9eLiRA7u218MJosR1Sg" alt="RoMore Elite Logo" class="h-16 w-auto object-contain"></a>
+<p class="font-body-md text-body-md text-on-surface-variant text-center md:text-left">© 2024 ROMORE ELITE AUTO CARE. PRECISION DEFINED.</p>
+</div>
+<div class="flex gap-8"><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="#">Privacy Policy</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="#">Terms of Service</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="https://wa.me/971559151072">Contact</a><a class="font-body-md text-body-md text-tertiary underline transition-all duration-300" href="porfolio.html">Portfolio</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="tel:+971559151072">+971 55 915 1072</a></div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-surface-container-lowest/95 dark:bg-surface-container-lowest/95 backdrop-blur-xl fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant/30 shadow-[0_-4px_24px_rgba(0,0,0,0.8)] flex justify-around items-center px-4 pb-6 pt-2"><a href="showroom.html" class="flex flex-col items-center justify-center text-outline hover:text-tertiary/80 active:scale-90 transition-all"><span class="material-symbols-outlined">directions_car</span><span class="font-label-caps text-label-caps mt-1">Showroom</span></a><a href="services.html" class="flex flex-col items-center justify-center text-tertiary dark:text-tertiary shadow-[0_0_15px_rgba(0,242,255,0.3)] bg-tertiary-container/20 rounded-xl px-4 py-1 active:scale-90 transition-all"><span class="material-symbols-outlined">auto_fix_high</span><span class="font-label-caps text-label-caps mt-1">Services</span></a><a href="book.html" class="flex flex-col items-center justify-center text-outline hover:text-tertiary/80 active:scale-90 transition-all"><span class="material-symbols-outlined">calendar_today</span><span class="font-label-caps text-label-caps mt-1">Book</span></a><a href="porfolio.html" class="flex flex-col items-center justify-center text-outline hover:text-tertiary/80 active:scale-90 transition-all"><span class="material-symbols-outlined">person</span><span class="font-label-caps text-label-caps mt-1">Profile</span></a></nav>
+<!-- Floating Action Button -->
+<a href="https://wa.me/971559151072" target="_blank" class="fixed right-6 bottom-24 md:bottom-12 bg-[#25D366] text-white p-4 rounded-full shadow-[0_0_20px_rgba(37,211,102,0.4)] hover:scale-110 active:scale-95 transition-all z-40 flex items-center justify-center"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span></a>
+<script>
+        // Simple scroll parallax effect for glass cards
+        window.addEventListener('scroll', () => {
+            const cards = document.querySelectorAll('.glass-panel');
+            cards.forEach(card => {
+                const speed = 0.05;
+                const rect = card.getBoundingClientRect();
+                const visible = rect.top < window.innerHeight && rect.bottom > 0;
+                if (visible) {
+                    const shift = (rect.top - window.innerHeight / 2) * speed;
+                    card.style.transform = `translateY(${shift}px)`;
+                }
+            });
+        });
+
+        // Intersection Observer for stats animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fadeIn');
+                    // In a real scenario, you'd trigger the count-up here
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.font-stat-value').forEach(stat => observer.observe(stat));
+    </script>
+
+
+
+
+
+
+</body></html>

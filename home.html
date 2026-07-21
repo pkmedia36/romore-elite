@@ -1,0 +1,322 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ROMORE ELITE | Precision Auto Care</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&amp;family=Hanken+Grotesk:wght@400;600&amp;family=JetBrains+Mono:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;family=Montserrat:wght@100..900&amp;display=swap" rel="stylesheet">
+<style>
+        @layer base {
+            body {
+                @apply bg-background text-on-surface antialiased selection:bg-tertiary selection:text-on-tertiary;
+            }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .neon-border-hover:hover {
+            box-shadow: 0 0 15px rgba(0, 242, 255, 0.3);
+            border-color: #00dbe7;
+        }
+        .glass-panel {
+            background: rgba(26, 26, 26, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-container": "#000c0d",
+                      "secondary-container": "#474746",
+                      "primary-fixed-dim": "#c9c6c5",
+                      "surface-container-low": "#1c1b1b",
+                      "neon-glow": "rgba(0, 242, 255, 0.4)",
+                      "surface-charcoal": "#242424",
+                      "tertiary-fixed-dim": "#00dbe7",
+                      "error-container": "#93000a",
+                      "inverse-on-surface": "#313030",
+                      "secondary-fixed-dim": "#c8c6c5",
+                      "on-surface": "#e5e2e1",
+                      "outline-variant": "#444748",
+                      "on-tertiary-fixed-variant": "#004f54",
+                      "primary-container": "#0a0a0a",
+                      "on-tertiary": "#00363a",
+                      "primary": "#c9c6c5",
+                      "tertiary": "#00dbe7",
+                      "inverse-surface": "#e5e2e1",
+                      "surface-bright": "#3a3939",
+                      "on-error": "#690005",
+                      "surface": "#141313",
+                      "outline": "#8e9192",
+                      "surface-variant": "#353434",
+                      "background": "#141313",
+                      "surface-container-high": "#2b2a2a",
+                      "on-primary": "#313030",
+                      "inverse-primary": "#5f5e5e",
+                      "on-primary-fixed-variant": "#474646",
+                      "on-primary-fixed": "#1c1b1b",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-secondary-fixed": "#1c1b1b",
+                      "surface-dim": "#141313",
+                      "on-primary-container": "#7b7979",
+                      "on-tertiary-container": "#00878e",
+                      "on-secondary-container": "#b7b5b4",
+                      "on-secondary": "#313030",
+                      "primary-fixed": "#e5e2e1",
+                      "error": "#ffb4ab",
+                      "on-surface-variant": "#c4c7c7",
+                      "on-error-container": "#ffdad6",
+                      "tertiary-fixed": "#74f5ff",
+                      "secondary-fixed": "#e5e2e1",
+                      "surface-container-highest": "#353434",
+                      "surface-tint": "#c9c6c5",
+                      "metallic-silver": "#C0C0C0",
+                      "secondary": "#c8c6c5",
+                      "on-tertiary-fixed": "#002022",
+                      "on-secondary-fixed-variant": "#474746",
+                      "on-background": "#e5e2e1",
+                      "surface-container": "#201f1f"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "section-padding-mobile": "64px",
+                      "gutter": "24px",
+                      "section-padding-desktop": "120px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "display-hero": ["Montserrat"],
+                      "stat-value": ["Montserrat"],
+                      "headline-lg-mobile": ["Montserrat"],
+                      "headline-md": ["Montserrat"],
+                      "body-lg": ["Hanken Grotesk"],
+                      "label-caps": ["JetBrains Mono"],
+                      "headline-lg": ["Montserrat"],
+                      "body-md": ["Hanken Grotesk"]
+              },
+              "fontSize": {
+                      "display-hero": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "900"}],
+                      "stat-value": ["40px", {"lineHeight": "1.0", "fontWeight": "800"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "label-caps": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                      "headline-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background overflow-x-hidden scroll-smooth">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-md border-b border-outline-variant/20 shadow-[0_0_20px_rgba(0,242,255,0.1)]">
+<div class="flex justify-between items-center px-gutter py-4 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-tertiary cursor-pointer active:scale-95 transition-transform">menu</span>
+<a href="home.html" class="block active:scale-95 transition-transform"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDklZuiFfA9OSJlsgD52aB1l0aw4GLzdeh4KM6mr6_6q2Qe8V0UEV_N4hDEbFBQo-00t7v5KixOUJNhC77PAIWKE4ZU7Oxn0dFcnYf5XvzK9mV8Zi_NmyW01KUMiPi9ukOfako66fD_16c7SaZfAuj819yPwP0aF1CYJkFZZnLlyuGywohLD9gF3SOxp2i4ujX-HdC0qRVHkNsXLLy3ye1uQ5uzMut4PIJ8SSzgbIF-K5MUVX4uyO6fmxfABhNA5vHYyA" alt="RoMore Elite Logo" class="h-12 w-auto object-contain"></a>
+</div>
+<nav class="hidden md:flex gap-8"><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="home.html">Home</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="services.html">Services</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="showroom.html">Showroom</a><a class="font-label-caps text-label-caps text-tertiary font-bold hover:text-tertiary transition-colors duration-300" href="book.html">Book</a></nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-tertiary cursor-pointer active:scale-95 transition-transform">account_circle</span>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
+<div class="w-full h-full bg-cover bg-center" data-alt="A cinematic, low-angle shot of a matte black supercar in a high-end private automotive gallery at night. The car's polished surfaces catch vibrant cyan and electric blue neon light reflections from overhead strip lights. The atmosphere is moody and expensive, with deep charcoal shadows and a 'wet' mirror-like finish on the floor. Cinematic atmosphere with high contrast." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBS__kFzoFZky7tznjT_LdnKWrBBxEi3FRZd2bHVHzBi-ruJCBTKwmOWHmJ0rcIaREcBwEglY8NEz6qT-7rl5ulxWLoJFGOQmprtY7srtwNyio-qRwH96St57wjTnOh9VtZtK1XMjARi2dZ7kgy6sk9TZ5jiETDwreDDLSHLPYMrzvG3lpk8CDvP3r3dn019enNmlyn26696fgoUl_Q-RNojuO-7MSIEjSTvR5W2cZRljaYptPLSqt_')"></div>
+</div>
+<div class="relative z-20 text-center px-gutter max-w-4xl">
+<div class="inline-block px-4 py-1 mb-6 border border-tertiary/30 bg-tertiary/5 rounded-full">
+<span class="font-label-caps text-label-caps text-tertiary tracking-widest">ESTABLISHED PERFECTION</span>
+</div>
+<h2 class="font-display-hero text-[56px] md:text-display-hero text-on-surface mb-6 uppercase">The Pinnacle of Precision.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">
+                    Premium auto detailing for those who demand perfection. We treat every vehicle as a masterpiece in progress.
+                </p>
+<div class="flex flex-col md:flex-row gap-6 justify-center items-center"><a href="book.html" class="px-10 py-4 bg-tertiary text-on-tertiary font-label-caps text-label-caps font-bold rounded-lg shadow-[0_0_30px_rgba(0,242,255,0.4)] hover:shadow-[0_0_50px_rgba(0,242,255,0.6)] active:scale-95 transition-all duration-300">Book Your Slot</a><a href="porfolio.html" class="px-10 py-4 border border-outline text-on-surface font-label-caps text-label-caps rounded-lg hover:border-tertiary hover:text-tertiary transition-all duration-300">View Portfolio</a></div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce flex flex-col items-center gap-2">
+<span class="font-label-caps text-[10px] text-outline uppercase tracking-tighter">Explore Services</span>
+<span class="material-symbols-outlined text-outline">expand_more</span>
+</div>
+</section>
+<!-- Why Choose Us / Bento Grid -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-surface-dim">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="mb-16 text-center">
+<h3 class="font-headline-lg text-headline-lg mb-4">Craftsmanship Matters</h3>
+<div class="h-1 w-24 bg-tertiary mx-auto shadow-[0_0_10px_#00dbe7]"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Ceramic Coating Card -->
+<div class="group relative bg-surface-charcoal border border-outline-variant/30 rounded-xl overflow-hidden hover:border-tertiary/50 transition-all duration-500">
+<div class="h-64 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform duration-700" data-alt="Close up of water beading perfectly on a deep blue ceramic coated car hood. The surface is so reflective it looks like liquid glass. Neon blue studio lighting creates sharp highlights. High-contrast, technical mastery aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCrmsN--t-7yxaBk3Mtb_nnFc8e56Gd11YGmFgu4OvNOwjfAyCbf4D2oWCqMFE-HlTmV7aOU4R2cRI8lTcsYaY2i8V4mhO6GmeqeqpJr6cl8iW4xlBpf66BgOlX8fzFM4cjmC5B0VvTSLNEdqbnmKwYjA1xyxo3NBnwNffmFqsnAP23lY-k4J7H_JOyn3dbbhoniMB8G6qWjqq-TyTGgt6Gq3GmX6dWezRTT_wc9HBTjoFro_zwB7l4')"></div>
+</div>
+<div class="p-8">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-4">shield</span>
+<h4 class="font-headline-md text-headline-md mb-4 text-on-surface">Ceramic Coating</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">The ultimate shield for your investment. Our 9H hardness ceramic coatings provide years of protection and an unmatched hydrophobic shine.</p>
+</div>
+</div>
+<!-- Paint Correction Card -->
+<div class="group relative bg-surface-charcoal border border-outline-variant/30 rounded-xl overflow-hidden hover:border-tertiary/50 transition-all duration-500">
+<div class="h-64 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform duration-700" data-alt="A professional detailer using a dual-action polisher on a red high-performance car. The light from a focused LED inspection lamp shows the transition from swirled paint to a mirror finish. Dramatic lighting, sparks of light reflecting off the polish." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDpENs9Yvq2pa9tQzR64VIM5dbwUPHkX8YORVWTVK_T2HVkacIuxpALDaZXckwKImJR26_ttcK_v0o5KiJJNjfcYowiqvIpoTcxr7CSzbQ-1rZ_TSafNHdgNPxQEGrJmcDYU8EqejyajkKDrk2Lu1EUM1iHkNovc1Oc4RhFXPZusPIIP4jCySCojFfYQFXgVUfUuko_cFlQ2ACql_tfoKZ_8E3rTfzRnDaBNG8Gmw-_GEG2D68OLY9n')"></div>
+</div>
+<div class="p-8">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-4">auto_fix_high</span>
+<h4 class="font-headline-md text-headline-md mb-4 text-on-surface">Paint Correction</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Removing swirls, scratches, and oxidation to reveal the true depth of your paint. We achieve a flawless, concours-level finish every time.</p>
+</div>
+</div>
+<!-- Interior Card -->
+<div class="group relative bg-surface-charcoal border border-outline-variant/30 rounded-xl overflow-hidden hover:border-tertiary/50 transition-all duration-500">
+<div class="h-64 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform duration-700" data-alt="Macro shot of a luxury car interior featuring high-grade leather stitching and carbon fiber trim. The surfaces are impeccably clean and have a soft matte glow. Subtle cyan ambient lighting in the footwell. Minimalist and ultra-clean aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCF7U3Q3co40CEBcumvRA1OCJSKDaRIcl2YZhqDpvKyZTGPr-BY1Z8PTozQ8Vq1uXDtiJxIrtfTPf1-Ru5Qv7bELqo5nmzMwy_CEigR821NaAHYjTbE1yILGiPJkcAUFyyDBizqH5RnT6rhfojaKyRV6P_FuHo9WJJdJ6Q8v4Gy_N3KgfEaIM1tOytrXmQhgc1WbX8Zdjr4LxGCxHSjg8IiyI7HhCBT0UqsS20jnB-aJ8bTREj9vCtB')"></div>
+</div>
+<div class="p-8">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-4">chair</span>
+<h4 class="font-headline-md text-headline-md mb-4 text-on-surface">Interior Detail</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Restoring the cockpit of your machine. From steam cleaning to leather conditioning, we ensure every inch of your interior feels factory-fresh.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section (By the Numbers) -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-surface">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="glass-panel rounded-2xl p-12 md:p-20 relative overflow-hidden">
+<!-- Background HUD element -->
+<div class="absolute -right-20 -top-20 opacity-5">
+<span class="material-symbols-outlined text-[300px] text-tertiary">speed</span>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-12 relative z-10">
+<div class="text-center">
+<div class="font-stat-value text-stat-value text-tertiary mb-2 counter" data-target="1500">810+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">Cars Detailed</div>
+</div>
+<div class="text-center">
+<div class="font-stat-value text-stat-value text-tertiary mb-2 counter" data-target="980">809+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">Happy Clients</div>
+</div>
+<div class="text-center">
+<div class="font-stat-value text-stat-value text-tertiary mb-2 counter" data-target="12">12</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">Years Experience</div>
+</div>
+<div class="text-center">
+<div class="font-stat-value text-stat-value text-tertiary mb-2 counter" data-target="05">05</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">Master Experts</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery / Showcase Section (Additional impact) -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<h3 class="font-headline-lg text-headline-lg mb-2">Reflecting Excellence</h3>
+<p class="font-body-md text-body-md text-outline">A glimpse into the RoMore showroom of results.</p>
+</div>
+<a class="text-tertiary font-label-caps text-label-caps flex items-center gap-2 hover:translate-x-2 transition-transform" href="porfolio.html">
+                        SEE FULL PORTFOLIO <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-12 gap-4 h-[600px]">
+<div class="col-span-12 md:col-span-8 bg-surface-charcoal rounded-xl overflow-hidden relative">
+<div class="w-full h-full bg-cover bg-center" data-alt="A wide angle shot of a pristine silver luxury sedan under bright, symmetrical studio lights. The car is on a high-gloss black platform. The reflections on the body are perfectly straight lines, highlighting the flawless paint correction. Deep charcoal background with subtle cyan light spill." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDM9KEPOEMc-uwdraY3Pp51RkHFzbSevb4ZCUqtKPi5wjoaohsI4mzfcPCiKFLUvGfQlHKeoWJ-ByRgw1Gf7AOTOqnzFzoSPw9jO-y9rk1diUntdzlWsJ7ffvJcZy12OUHvlI-54wdSBpdt3fW74hSwMpvHiwDrR1IDma7WGsmsdYWtmgUptuBvpKbzNNPgn1Lb0QzKkV3_bdjHvaKK8YHtCuQlUd6y_g9mG6ckKRoPwSPSceWoQq0h')"></div>
+</div>
+<div class="col-span-12 md:col-span-4 flex flex-col gap-4">
+<div class="h-1/2 bg-surface-charcoal rounded-xl overflow-hidden">
+<div class="w-full h-full bg-cover bg-center" data-alt="Macro close-up of a carbon fiber spoiler on a white supercar. The texture of the weave is sharp and clear. Golden hour sunlight creates a warm contrast with the cold neon studio vibe. Ultra-high definition detail." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA-94eqJ67HgyLJEXRGVKInSU8ErFKVEj_7fFtdD6dIIeuKC-MJE6ngpnQgGm5sUnCbbtxeCay81KCN1qO6UzBsS0NLgcgXQIy9fSC9DOdsO15KSiuM5XieCsZwP9FVM_3MABm96Pyv49iFjJmGlIb2Kui7pqs7Abzv7acdkF4LLooQlrMnhpJXBaTHc5SHlGVWKRy0sOwrvmcPeuaBVAwODRCv5ExbKLKenzEpK6RR7Kprbj46_pQo')"></div>
+</div>
+<div class="h-1/2 bg-surface-charcoal rounded-xl overflow-hidden">
+<div class="w-full h-full bg-cover bg-center" data-alt="Detail of a multi-spoke black alloy wheel with a bright cyan brake caliper behind it. Every surface is clean enough to eat off of. Moody lighting, tech-focused aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBRS2LLVGWSjzxouj-MzEabHI2iS9fVIVKSFytXjAURZEgBqdT5FePwx1NqFdg9xDh0NOmbI-RsTuVz3Zj7IwrlbTsLuKNMKQo-zz3W38KpnB1hsJpWw1yRebek3ykuihFQLskhbeejiIhb2jk375IRmAlaAH1CaMWyIlpDDXuBPnrMd84LgtaBIPEorHbGeKMTZYpzs3sJRyRP_yqW7Ik7N1-DmtSIyOCWQysk0BZZwiFh0u-CcfNM')"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-padding-mobile md:py-section-padding-desktop bg-surface-dim border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-center gap-base px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col items-center md:items-start gap-4">
+<a href="porfolio.html" class="block hover:opacity-80 transition-opacity"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2uFpcQvSfc06PkGQReGIphg7PJ7ChHYqytOYhRjG0v0JLFwMPdZUCNkm3vg_CcxzXYnK0F5XpWYlENq5JW_VRv-Hpy6yTiKJEWv2PpiVjxYne_n_ARV0ROYy5578QzyqhMULsizYTY8_Lx7vg88rvNYt7Xc5qH_SQbVpzHOmep82nkruniSLEVTwcaUw14KFkS1mTkhcbF9YI3UKxfoZWx5OOpDoM4b6-tDqUAyub4v1kpU5zCH3di61y5pzxLrPO-A" alt="RoMore Elite Logo" class="h-16 w-auto object-contain mb-4"></a>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm text-center md:text-left opacity-60">
+                    Redefining automotive care through technical mastery and obsessive attention to detail.
+                </p>
+</div>
+<div class="flex gap-8 my-8 md:my-0"><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="home.html">Home</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="{{DATA:SCREEN:SCREEN_6}}">Services</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="{{DATA:SCREEN:SCREEN_5}}">Portfolio</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="https://wa.me/971559151072">Contact</a></div>
+<div class="text-on-surface-variant font-body-md text-body-md opacity-40">
+                © 2024 ROMORE ELITE AUTO CARE. PRECISION DEFINED.
+            </div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-surface-container-lowest/95 backdrop-blur-xl border-t border-outline-variant/30 shadow-[0_-4px_24px_rgba(0,0,0,0.8)] z-50 rounded-t-xl"><a class="flex flex-col items-center justify-center text-tertiary shadow-[0_0_15px_rgba(0,242,255,0.3)] bg-tertiary-container/20 rounded-xl px-4 py-1 active:scale-90 transition-all" href="{{DATA:SCREEN:SCREEN_5}}"><span class="material-symbols-outlined">directions_car</span><span class="font-label-caps text-[10px] uppercase">Showroom</span></a><a class="flex flex-col items-center justify-center text-outline hover:text-tertiary/80 active:scale-90 transition-all" href="services.html"><span class="material-symbols-outlined">auto_fix_high</span><span class="font-label-caps text-[10px] uppercase">Services</span></a><a class="flex flex-col items-center justify-center text-outline hover:text-tertiary/80 active:scale-90 transition-all" href="profile.html"><span class="material-symbols-outlined">calendar_today</span><span class="font-label-caps text-[10px] uppercase">Book</span></a><a class="flex flex-col items-center justify-center text-outline hover:text-tertiary/80 active:scale-90 transition-all" href="#"><span class="material-symbols-outlined">person</span><span class="font-label-caps text-[10px] uppercase">Profile</span></a></nav>
+<!-- FAB -->
+<a href="https://wa.me/971559151072" target="_blank" class="fixed bottom-24 right-6 md:bottom-12 md:right-12 w-16 h-16 bg-[#25D366] rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(37,211,102,0.4)] hover:scale-110 active:scale-95 transition-all z-40"><svg class="w-8 h-8 text-white fill-current" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg></a>
+<script>
+        // Simple Intersection Observer for stat counters
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counter = entry.target;
+                    const target = parseInt(counter.getAttribute('data-target'));
+                    let count = 0;
+                    const speed = 2000 / target; // Total 2 seconds animation
+
+                    const updateCount = () => {
+                        if (count < target) {
+                            count++;
+                            counter.innerText = count.toString().padStart(target < 10 ? 2 : 1, '0') + (target > 500 ? '+' : '');
+                            setTimeout(updateCount, speed);
+                        } else {
+                            counter.innerText = target.toString().padStart(target < 10 ? 2 : 1, '0') + (target > 500 ? '+' : '');
+                        }
+                    };
+                    updateCount();
+                    observer.unobserve(counter);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.counter').forEach(counter => observer.observe(counter));
+    </script>
+
+
+
+
+
+
+</body></html>
